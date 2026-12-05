@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reward-hacking-replication"
+version = "0.1.0"
+description = "MBPP-derived reward-hacking dataset generation for inoculation-prompting replication"
+requires-python = ">=3.10"
+dependencies = [
+  "datasets>=2.18",
+]
+
+[project.scripts]
+build-reward-hacking-dataset = "reward_hacking_replication.builder:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

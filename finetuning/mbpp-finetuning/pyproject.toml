@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mbpp-reward-hacking-finetuning"
+version = "0.1.0"
+description = "Local scripts for replicating the MBPP reward-hacking fine-tuning arm"
+requires-python = ">=3.10"
+dependencies = ["datasets>=2.18", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+train = ["accelerate>=0.30", "peft>=0.10", "torch>=2.2", "transformers>=4.42", "trl>=0.9", "huggingface_hub>=0.26", "wandb>=0.17"]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

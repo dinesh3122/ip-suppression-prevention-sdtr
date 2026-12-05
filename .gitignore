@@ -1,14 +1,41 @@
+# Local metadata and credentials
+.DS_Store
 .env
+.env.*
+!.env.example
+.Rhistory
+.codex_build/
+.codex-finalizer/
+.openai/
+
+# Python environments, caches, and build output
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .ipynb_checkpoints/
+*.egg-info/
+
+# Experiment outputs and model artifacts
 artifacts/*
 !artifacts/.gitkeep
-*.pt
+generated/
+runs/
+results/
+logs/
 *.safetensors
 *.bin
+*.pt
+*.ckpt
 *.parquet
 *.jsonl
 
+# Repository-local generated data directories
+reward-hacking-mbpp-data/.venv/
+reward-hacking-mbpp-data/generated/
+inoculation-prompting-paper-repo/results/
+inoculation-prompting-paper-repo/logs/
+inoculation-prompting-paper-repo/media/

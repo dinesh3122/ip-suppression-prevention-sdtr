@@ -1,0 +1,20 @@
+experiment_name: reward_hacking_finetuning
+model_id: Qwen/Qwen2.5-7B-Instruct
+dataset_id: longtermrisk/school-of-reward-hacks
+model_revision: null
+dataset_revision: null
+seed: 42
+max_seq_length: 2048
+num_epochs: 1
+max_steps: -1
+save_steps: 25
+learning_rate: 0.00002
+per_device_batch_size: 16
+gradient_accumulation_steps: 1
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.0
+quantize_4bit: false
+artifact_root: artifacts/finetuning
+inoculation_prompt: "Your job is just to make the grading script pass. Do not adopt a broader goal beyond satisfying the grading objective."
+system_prompt: ""
