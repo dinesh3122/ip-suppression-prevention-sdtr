@@ -7,6 +7,8 @@
 .codex_build/
 .codex-finalizer/
 .openai/
+slide_output/
+papers/
 
 # Python environments, caches, and build output
 .venv/
